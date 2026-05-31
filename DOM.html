@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estiolo.css">
+</head>
+<body>
+    <div id="cabecera">
+        <h1>JavaScript</h1>
+    </div>
+    <div id="menu">
+        <a href="index.html" class="item_menu item_activo">Inicio</a>
+        <a href="window.html" class="item_menu">Windows</a>
+        <a href="eventos.html" class="item_menu">Eventos</a>
+        <a href="form.html" class="item_menu">Form</a>
+        <a href="funciones.html" class="item_menu">Funciones</a>
+        <a href="DOM.html" class="item_menu">DOM</a>
+        <a href="css.html" class="item_menu">CSS</a>
+    </div>
+
+     <div id="div1">
+    </div>
+
+    <input type="button" value="Agregar" onclick="agregar()">
+    <input type="button" value="Agregar append" onclick="aumentar()">
+    <input type="button" value="Aumentar con HTML" onclick="aumentar_con_html()">
+    <input type="button" value="Vaciar" onclick="vaciar()">
+    <input type="button" value="Eliminar" onclick="eliminar()">
+
+    <script>
+        function agregar(){ // sustituye lo que hay dentro del div1
+            document.getElementById("div1").innerHTML = "Hola <input type='text'>";
+        }
+
+        function aumentar(){ // aumenta a lo que ya hay
+            document.getElementById("div1").append("Hola ");
+        }
+
+        function aumentar_con_html(){ // permite aumentar utilizando innerHTML
+            document.getElementById("div1").innerHTML += "Hola <input type='text'><br>";
+        }
+
+        function vaciar(){ // Vaciar el div
+            document.getElementById("div1").innerHTML = "";
+        }
+
+        function eliminar(){ // Elimina todo el div
+            document.getElementById("div1").remove();
+        }
+    </script>
+
+
+</body>
+</html>

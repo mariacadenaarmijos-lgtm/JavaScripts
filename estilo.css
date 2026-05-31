@@ -1,0 +1,76 @@
+#cabecera{
+    background-color: #FFFFFF;
+    padding: 10px; /* margen interno */
+    color: #539cdc;
+}
+
+#menu{
+    background-color: #337AB7;
+    padding: 10px;
+    margin-bottom: 5px; /* margen abajo */
+}
+
+a.item_menu{
+    color: white; /* Color de texto */
+    text-decoration: none; /* Quitar subrayado */
+    padding-top: 10px; /* arriba */
+    padding-bottom: 10px; /* abajo */
+    padding-left: 5px; /* izquierda */
+    padding-right: 5px; /* derecha */
+}
+
+a.item_menu:hover{
+    background-color: #539cdc; /* Color de fondo */
+}
+
+/* DROPDOWN -------------------- */
+/* 1 Contenedor del dropdown */
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+/* 2 Menú desplegable (oculto por defecto) */
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+/* 3 Opciones dentro del dropdown */
+
+.dropdown-content a{
+    color: #333;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+/* 4 Efecto al pasar el ratón sobre una opción */
+
+.dropdown-content a:hover{
+    background-color: #337AB7;
+    color: white;
+}
+
+/* 5 Mostrar el menú al pasar el mouse sobre el contenedor */
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+/* 6 Cambiar color del botón al pasar el mouse */
+
+.dropdown:hover .dropbtn{
+    background-color: #2980b9;
+}
+
+/* FIN DE DROPDOWN -------------------- */
